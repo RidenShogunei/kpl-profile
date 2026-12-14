@@ -1,0 +1,9 @@
+Data & Compliance Notice
+
+1. Source: Publicly accessible Honor of Kings / KPL match statistics endpoints.
+2. Scope: Non-commercial personal research, educational, and open-source analytics only.
+3. No Raw Data Redistribution: This repository and its release artifacts do NOT redistribute
+   raw battle-level JSON payloads or raw match databases. Only source code, configuration,
+   model pipelines, and anonymized aggregate outputs are published.
+4. Rate Limiting: The collector enforces polite serial requests (>= 300ms interval) and
+   respects idempotent caching to minimize upstream load.

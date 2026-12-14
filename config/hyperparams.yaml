@@ -1,0 +1,16 @@
+# 预定义超参搜索网格（供确定性 CLI 调参）
+team_hero_joint:
+  tau_days: [45, 75, 120]
+  ridge_alpha: [5.0, 15.0, 40.0]
+  logit_c: [0.2, 0.5, 1.0]
+
+player_process:
+  tau_days: [60, 90]
+  ridge_alpha: [10.0, 30.0]
+  min_games_for_score: 10
+  bootstrap_samples: 200
+
+gates:
+  min_mvp_spearman: 0.50
+  min_rolling_auc: 0.60
+  max_psi: 0.10

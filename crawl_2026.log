@@ -1,0 +1,36 @@
+=== Crawling 20260003 ===
+[PROGRESS] league=20260003 40/562 (fetched=40, skipped=0, failed=0)
+[PROGRESS] league=20260003 80/562 (fetched=80, skipped=0, failed=0)
+[PROGRESS] league=20260003 120/562 (fetched=120, skipped=0, failed=0)
+[PROGRESS] league=20260003 160/562 (fetched=160, skipped=0, failed=0)
+[PROGRESS] league=20260003 200/562 (fetched=200, skipped=0, failed=0)
+[PROGRESS] league=20260003 240/562 (fetched=240, skipped=0, failed=0)
+[PROGRESS] league=20260003 280/562 (fetched=280, skipped=0, failed=0)
+[PROGRESS] league=20260003 320/562 (fetched=320, skipped=0, failed=0)
+[PROGRESS] league=20260003 360/562 (fetched=360, skipped=0, failed=0)
+[PROGRESS] league=20260003 400/562 (fetched=400, skipped=0, failed=0)
+[PROGRESS] league=20260003 440/562 (fetched=440, skipped=0, failed=0)
+[PROGRESS] league=20260003 480/562 (fetched=480, skipped=0, failed=0)
+[PROGRESS] league=20260003 520/562 (fetched=520, skipped=0, failed=0)
+[PROGRESS] league=20260003 560/562 (fetched=560, skipped=0, failed=0)
+=== Done 20260003: CrawlStats(league_id='20260003', finished_matches=136, total_battles=562, fetched=562, skipped=0, failed=0) ===
+=== Crawling 20260001 ===
+[PROGRESS] league=20260001 80/573 (fetched=61, skipped=19, failed=0)
+[PROGRESS] league=20260001 200/573 (fetched=147, skipped=53, failed=0)
+[PROGRESS] league=20260001 240/573 (fetched=182, skipped=58, failed=0)
+[PROGRESS] league=20260001 280/573 (fetched=221, skipped=59, failed=0)
+[PROGRESS] league=20260001 320/573 (fetched=259, skipped=61, failed=0)
+[PROGRESS] league=20260001 360/573 (fetched=296, skipped=64, failed=0)
+[PROGRESS] league=20260001 440/573 (fetched=367, skipped=73, failed=0)
+[PROGRESS] league=20260001 480/573 (fetched=407, skipped=73, failed=0)
+[PROGRESS] league=20260001 520/573 (fetched=440, skipped=80, failed=0)
+[PROGRESS] league=20260001 560/573 (fetched=479, skipped=81, failed=0)
+=== Done 20260001: CrawlStats(league_id='20260001', finished_matches=136, total_battles=573, fetched=489, skipped=84, failed=0) ===
+=== Crawling 20260002 ===
+[PROGRESS] league=20260002 40/188 (fetched=40, skipped=0, failed=0)
+[PROGRESS] league=20260002 80/188 (fetched=80, skipped=0, failed=0)
+[PROGRESS] league=20260002 120/188 (fetched=120, skipped=0, failed=0)
+[PROGRESS] league=20260002 160/188 (fetched=160, skipped=0, failed=0)
+=== Done 20260002: CrawlStats(league_id='20260002', finished_matches=38, total_battles=188, fetched=188, skipped=0, failed=0) ===
+=== Crawling 20260004 ===
+=== Done 20260004: CrawlStats(league_id='20260004', finished_matches=54, total_battles=244, fetched=0, skipped=244, failed=0) ===

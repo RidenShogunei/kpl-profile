@@ -1,0 +1,37 @@
+# 赛事阶段粒度版本映射（KPL 比赛服按阶段锁版本）
+stages:
+  - league_id: "20260001"
+    stage_names: ["cgs1", "cgs2", "cgs3", "kws"]
+    version_id: "2026春-常规赛"
+    order: 1
+    confidence: "high"
+  - league_id: "20260001"
+    stage_names: ["jhs", "js"]
+    version_id: "2026春-季后赛"
+    order: 2
+    confidence: "high"
+  - league_id: "20260002"
+    stage_names: ["dbtts", "sbtts", "js"]
+    version_id: "2026挑杯"
+    order: 3
+    confidence: "high"
+  - league_id: "20260003"
+    stage_names: ["cgs1", "cgs2", "cgs3", "kws"]
+    version_id: "2026夏-常规赛"
+    order: 4
+    confidence: "high"
+  - league_id: "20260003"
+    stage_names: ["jhs", "js"]
+    version_id: "2026夏-季后赛"
+    order: 5
+    confidence: "high"
+  - league_id: "20260004"
+    stage_names: ["lts", "tws", "fjs"]
+    version_id: "2026年总-小组/突围"
+    order: 6
+    confidence: "high"
+  - league_id: "20260004"
+    stage_names: ["tts", "zjs"]
+    version_id: "2026年总-淘汰/决赛"
+    order: 7
+    confidence: "high"

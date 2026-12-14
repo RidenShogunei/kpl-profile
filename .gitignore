@@ -1,0 +1,12 @@
+# Raw battle-level JSONs and local DuckDB must NEVER be committed to git
+data/raw/
+data/processed/
+models/registry.json
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
